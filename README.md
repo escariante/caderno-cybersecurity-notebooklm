@@ -282,7 +282,7 @@ Este projeto demonstrou que ferramentas de IA como o NotebookLM, quando usadas c
 
 ---
 
-## 👤 Autor
+## 👤 Autor - Rafael Escariante
 
 Projeto desenvolvido como parte do Bootcamp na **[DIO — Digital Innovation One](https://www.dio.me)**.
 
